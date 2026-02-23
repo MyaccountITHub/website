@@ -1,0 +1,479 @@
+/* ====================================
+   style.css — базовые стили
+   Версия: 1.0 (ветка main)
+   ==================================== */
+
+/* ─── Сброс и переменные ─────────────── */
+:root {
+  --bg:       #faf8f4;
+  --white:    #ffffff;
+  --ink:      #1a1512;
+  --muted:    #7a6e63;
+  --accent:   #8b4513;
+  --accent-light: #c4622d;
+  --border:   #e8e0d5;
+  --shadow:   0 4px 20px rgba(26, 21, 18, 0.08);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+a { text-decoration: none; color: inherit; }
+
+img { max-width: 100%; display: block; }
+
+/* ─── Контейнер ──────────────────────── */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ─── Кнопки ─────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  border: none;
+}
+
+.btn:hover { opacity: 0.85; transform: translateY(-2px); }
+
+.btn--primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn--light {
+  background: #fff;
+  color: var(--accent);
+}
+
+.btn--small {
+  padding: 7px 18px;
+  font-size: 13px;
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ─── Шапка ──────────────────────────── */
+.header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+}
+
+.nav__link {
+  font-size: 15px;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+.nav__link:hover,
+.nav__link--active {
+  color: var(--accent);
+}
+
+/* ─── Hero ───────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, #3d2314 0%, #8b4513 100%);
+  color: #fff;
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.hero__content {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.hero__title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero__sub {
+  font-size: 17px;
+  opacity: 0.85;
+  margin-bottom: 32px;
+}
+
+/* ─── Секция ─────────────────────────── */
+.section {
+  padding: 64px 0;
+}
+
+.section__title {
+  font-size: 1.8rem;
+  margin-bottom: 36px;
+  color: var(--ink);
+}
+
+/* ─── Сетка книг ─────────────────────── */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* ─── Карточка книги ─────────────────── */
+.book-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.book-card__cover {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book-card__icon {
+  font-size: 3.5rem;
+}
+
+.book-card__info {
+  padding: 18px 20px 20px;
+}
+
+.book-card__genre {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.book-card__title {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.book-card__author {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.book-card__price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+/* ─── Баннер ─────────────────────────── */
+.banner {
+  background: var(--accent);
+  color: #fff;
+  padding: 64px 0;
+  text-align: center;
+}
+
+.banner__title {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+}
+
+.banner__text {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 28px;
+}
+
+/* ─── Подвал ─────────────────────────── */
+.footer {
+  background: var(--ink);
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  padding: 28px 0;
+  font-size: 14px;
+}
+
+/* ─── Адаптивность ───────────────────── */
+@media (max-width: 768px) {
+  .books-grid { grid-template-columns: 1fr 1fr; }
+  .nav { gap: 16px; }
+}
+
+@media (max-width: 480px) {
+  .books-grid { grid-template-columns: 1fr; }
+}
+
+/* ====================================
+   Дополнения из ветки new-design
+   ==================================== */
+
+/* ─── Page Hero (внутренние страницы) ── */
+.page-hero {
+  background: linear-gradient(135deg, #2d1a0e 0%, #6b3410 100%);
+  color: #fff;
+  padding: 56px 0;
+  text-align: center;
+}
+
+.page-hero__title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 10px;
+}
+
+.page-hero__sub {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* ─── Фильтры каталога ───────────────── */
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--white);
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn--active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* ─── О нас: сетка ──────────────────── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+.about-text h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+.about-text p {
+  margin-bottom: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.stat-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card__number {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.stat-card__label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ─── Разделитель ────────────────────── */
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 48px 0;
+}
+
+/* ─── Команда ────────────────────────── */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.team-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px 20px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.team-card__avatar {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.team-card__name {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.team-card__role {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ─── Контакты: сетка ────────────────── */
+.contacts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.contacts-info h2,
+.contact-form-wrap h2 {
+  font-size: 1.4rem;
+  margin-bottom: 24px;
+  color: var(--accent);
+}
+
+.contacts-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contacts-list__item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.contacts-list__icon {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ─── Форма ──────────────────────────── */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: bold;
+}
+
+.form-input {
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--white);
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: var(--accent);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ─── Адаптивность (new-design) ──────── */
+@media (max-width: 768px) {
+  .about-grid      { grid-template-columns: 1fr; gap: 32px; }
+  .team-grid       { grid-template-columns: 1fr 1fr; }
+  .contacts-grid   { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .about-stats     { grid-template-columns: 1fr 1fr; }
+  .team-grid       { grid-template-columns: 1fr; }
+}

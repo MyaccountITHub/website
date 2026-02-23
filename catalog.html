@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страница книг — Каталог</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">📚 Страница книг</a>
+      <nav class="nav">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link nav__link--active" href="catalog.html">Каталог</a>
+        <a class="nav__link" href="about.html">О нас</a>
+        <a class="nav__link" href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Каталог книг</h1>
+        <p class="page-hero__sub">Выберите жанр и найдите свою следующую книгу</p>
+      </div>
+    </section>
+
+    <!-- Фильтры -->
+    <section class="section">
+      <div class="container">
+
+        <div class="filters">
+          <button class="filter-btn filter-btn--active" type="button">Все</button>
+          <button class="filter-btn" type="button">Романы</button>
+          <button class="filter-btn" type="button">Детективы</button>
+          <button class="filter-btn" type="button">Фантастика</button>
+          <button class="filter-btn" type="button">Нон-фикшн</button>
+        </div>
+
+        <div class="books-grid">
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#d4e8c2;">
+              <span class="book-card__icon">📗</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Роман</p>
+              <h3 class="book-card__title">Мастер и Маргарита</h3>
+              <p class="book-card__author">Михаил Булгаков</p>
+              <p class="book-card__price">490 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#fde8c8;">
+              <span class="book-card__icon">📙</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Детектив</p>
+              <h3 class="book-card__title">Убийство в «Восточном экспрессе»</h3>
+              <p class="book-card__author">Агата Кристи</p>
+              <p class="book-card__price">380 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#d8e0f8;">
+              <span class="book-card__icon">📘</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Антиутопия</p>
+              <h3 class="book-card__title">1984</h3>
+              <p class="book-card__author">Джордж Оруэлл</p>
+              <p class="book-card__price">420 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#f8d8e0;">
+              <span class="book-card__icon">📕</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Фантастика</p>
+              <h3 class="book-card__title">Дюна</h3>
+              <p class="book-card__author">Фрэнк Герберт</p>
+              <p class="book-card__price">650 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#e8f0d4;">
+              <span class="book-card__icon">📒</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Нон-фикшн</p>
+              <h3 class="book-card__title">Sapiens: Краткая история человечества</h3>
+              <p class="book-card__author">Юваль Ной Харари</p>
+              <p class="book-card__price">720 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#f0e8d4;">
+              <span class="book-card__icon">📓</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Роман</p>
+              <h3 class="book-card__title">Преступление и наказание</h3>
+              <p class="book-card__author">Фёдор Достоевский</p>
+              <p class="book-card__price">390 ₽</p>
+              <a class="btn btn--small" href="#">Купить</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Страница книг. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

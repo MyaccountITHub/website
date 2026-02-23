@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страница книг — Контакты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">📚 Страница книг</a>
+      <nav class="nav">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="catalog.html">Каталог</a>
+        <a class="nav__link" href="about.html">О нас</a>
+        <a class="nav__link nav__link--active" href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Контакты</h1>
+        <p class="page-hero__sub">Мы всегда рады ответить на ваши вопросы</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="contacts-grid">
+
+          <!-- Контактная информация -->
+          <div class="contacts-info">
+            <h2>Свяжитесь с нами</h2>
+
+            <ul class="contacts-list">
+              <li class="contacts-list__item">
+                <span class="contacts-list__icon">📍</span>
+                <div>
+                  <strong>Адрес</strong><br>
+                  г. Москва, ул. Книжная, д. 12
+                </div>
+              </li>
+              <li class="contacts-list__item">
+                <span class="contacts-list__icon">📞</span>
+                <div>
+                  <strong>Телефон</strong><br>
+                  +7 (495) 123-45-67
+                </div>
+              </li>
+              <li class="contacts-list__item">
+                <span class="contacts-list__icon">✉️</span>
+                <div>
+                  <strong>Email</strong><br>
+                  hello@stranicaknig.ru
+                </div>
+              </li>
+              <li class="contacts-list__item">
+                <span class="contacts-list__icon">🕐</span>
+                <div>
+                  <strong>Режим работы</strong><br>
+                  Пн–Пт: 9:00–20:00<br>
+                  Сб–Вс: 10:00–18:00
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Форма обратной связи -->
+          <div class="contact-form-wrap">
+            <h2>Написать нам</h2>
+            <form class="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <label class="form-label" for="name">Ваше имя</label>
+                <input class="form-input" type="text" id="name" name="name" placeholder="Иван Иванов" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="ivan@example.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Сообщение</label>
+                <textarea class="form-input form-textarea" id="message" name="message" placeholder="Ваш вопрос..." rows="5" required></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Отправить</button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Страница книг. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

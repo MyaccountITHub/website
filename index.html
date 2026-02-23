@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страница книг — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">📚 Страница книг</a>
+      <nav class="nav">
+        <a class="nav__link nav__link--active" href="index.html">Главная</a>
+        <a class="nav__link" href="catalog.html">Каталог</a>
+        <a class="nav__link" href="about.html">О нас</a>
+        <a class="nav__link" href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Найди книгу,<br>которая изменит тебя</h1>
+        <p class="hero__sub">Тысячи книг в одном месте — от классики до современной прозы</p>
+        <a class="btn btn--primary" href="catalog.html">Перейти в каталог</a>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Хиты продаж</h2>
+        <div class="books-grid">
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#d4e8c2;">
+              <span class="book-card__icon">📗</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Роман</p>
+              <h3 class="book-card__title">Мастер и Маргарита</h3>
+              <p class="book-card__author">Михаил Булгаков</p>
+              <p class="book-card__price">490 ₽</p>
+              <a class="btn btn--small" href="catalog.html">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#fde8c8;">
+              <span class="book-card__icon">📙</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Детектив</p>
+              <h3 class="book-card__title">Убийство в «Восточном экспрессе»</h3>
+              <p class="book-card__author">Агата Кристи</p>
+              <p class="book-card__price">380 ₽</p>
+              <a class="btn btn--small" href="catalog.html">Купить</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover" style="background:#d8e0f8;">
+              <span class="book-card__icon">📘</span>
+            </div>
+            <div class="book-card__info">
+              <p class="book-card__genre">Антиутопия</p>
+              <h3 class="book-card__title">1984</h3>
+              <p class="book-card__author">Джордж Оруэлл</p>
+              <p class="book-card__price">420 ₽</p>
+              <a class="btn btn--small" href="catalog.html">Купить</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="banner">
+      <div class="container">
+        <h2 class="banner__title">Новинки апреля уже в продаже</h2>
+        <p class="banner__text">Более 50 новых поступлений каждую неделю</p>
+        <a class="btn btn--light" href="catalog.html">Смотреть новинки</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Страница книг. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
